@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Boki-VideoAI Logo">
+  <defs>
+    <linearGradient id="bokiBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f9a8d4" />
+      <stop offset="52%" stop-color="#f472b6" />
+      <stop offset="100%" stop-color="#e3569b" />
+    </linearGradient>
+    <linearGradient id="innerHighlight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <!-- 圆角主底板（波奇樱花粉渐变） -->
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#bokiBg)" />
+  <rect
+    x="5.5"
+    y="5.5"
+    width="117"
+    height="117"
+    rx="26.5"
+    fill="none"
+    stroke="url(#innerHighlight)"
+    stroke-width="2"
+  />
+
+  <!-- 波奇标志性蓝 + 黄双发卡方块 -->
+  <g transform="rotate(-6 30 64)">
+    <rect
+      x="20"
+      y="41"
+      width="16"
+      height="16"
+      rx="4.5"
+      fill="#38bdf8"
+      stroke="#0b0f1a"
+      stroke-width="3"
+    />
+    <rect
+      x="20"
+      y="64"
+      width="16"
+      height="16"
+      rx="4.5"
+      fill="#facc15"
+      stroke="#0b0f1a"
+      stroke-width="3"
+    />
+  </g>
+
+  <!-- 主体几何字母 B + 内部播放三角形（深午夜蓝黑） -->
+  <path
+    fill="#0b0f1a"
+    fill-rule="evenodd"
+    d="M 46 34
+       C 46 30.7 48.7 28 52 28
+       L 74 28
+       C 85.8 28 94 35.4 94 46.2
+       C 94 53.5 89.9 59.1 83.2 61.6
+       C 91.8 64.1 97 70.9 97 79.8
+       C 97 91.8 87.8 100 74.8 100
+       L 52 100
+       C 48.7 100 46 97.3 46 94
+       Z
+       M 60 40
+       L 60 55
+       L 72.5 55
+       C 77.2 55 80.2 52.1 80.2 47.5
+       C 80.2 42.9 77.2 40 72.5 40
+       Z
+       M 60 67.5
+       C 60 66.2 61.4 65.4 62.5 66.1
+       L 80.5 76.6
+       C 81.6 77.2 81.6 78.8 80.5 79.4
+       L 62.5 89.9
+       C 61.4 90.6 60 89.8 60 88.5
+       Z"
+  />
+
+  <!-- 右上角 AI 四角星芒 -->
+  <path
+    fill="#0b0f1a"
+    d="M 101 16
+       Q 102.6 26.4 113 28
+       Q 102.6 29.6 101 40
+       Q 99.4 29.6 89 28
+       Q 99.4 26.4 101 16
+       Z"
+  />
+</svg>
